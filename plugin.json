@@ -2,13 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "deviantly",
   "displayName": "Deviantly",
-  "version": "1.0.0",
-  "description": "Research TikTok Shop products, print-on-demand niches, short-form videos and creators with Deviantly trend and sales data.",
+  "version": "1.1.0",
+  "description": "Find rising TikTok Shop, dropshipping and print-on-demand products. Check niche competition, viral videos and creators with Deviantly data.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Show emerging print-on-demand t-shirt ideas with low creator saturation.",
-    "Which TikTok Shop dropshipping products are rising this week?",
-    "Find viral TikTok videos about cleaning gadgets."
+    "Find 5 rising TikTok Shop pet products with few creators and show the evidence for each",
+    "Check whether the LED lamp niche is too crowded to enter and give a Go, Differentiate or Avoid verdict",
+    "Find Christmas t-shirt ideas for print on demand with strong buyer interest"
   ],
   "author": {
     "name": "Deviantly",
@@ -18,10 +18,20 @@
   "repository": "https://github.com/deviationlab/deviantly-antigravity-plugin",
   "license": "MIT",
   "keywords": [
-    "tiktok shop",
-    "print on demand",
+    "deviantly",
+    "tiktok-shop",
+    "tiktok",
     "dropshipping",
-    "trends",
-    "video research"
+    "print-on-demand",
+    "pod",
+    "ecommerce",
+    "product-research",
+    "winning-products",
+    "trending-products",
+    "niche-research",
+    "market-research",
+    "competitor-analysis",
+    "viral-videos",
+    "creator-analytics"
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: deviantly-metrics
-description: Authoritative Deviantly metric formulas, calculation scales, and interpretation thresholds for saturation_pct, buy_intent_pct, opportunity_score, early_score, demand_ratio, growth_pct, engagement_rate_pct, and lifecycle states. Load before interpreting or explaining any Deviantly numbers.
+description: Explains how Deviantly metrics are calculated and read, including saturation, buyer intent, opportunity score, growth and lifecycle state. Use when the user asks what a Deviantly number means. Don't use for finding products (use dropship-trend-radar or pod-winner-research).
 ---
 
 # Deviantly Authoritative Metric Definitions & Grounding Rules

@@ -1,6 +1,6 @@
 ---
 name: pod-winner-research
-description: End-to-end Print-on-Demand (POD) winning design and niche research workflow using live Deviantly data (t-shirts, hoodies, mugs, tumblers, ornaments, wall art, stickers). Use when the user asks for POD product ideas, design angles or niche validation.
+description: Finds print-on-demand (POD) design and product ideas for t-shirts, hoodies, mugs and more, with demand and competition data. Use when the user asks for POD ideas or design angles. Don't use for dropshipping products (use dropship-trend-radar) or a single niche verdict (use niche-check).
 ---
 
 # Print-on-Demand (POD) Winner Research Playbook
