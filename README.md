@@ -35,12 +35,13 @@ You need [Antigravity](https://antigravity.google/download) and a [Deviantly acc
 3. Ask:
 
    ```text
-   Find 5 rising TikTok Shop pet products with few creators
+   Find 5 rising TikTok Shop pet products and compare competing shops
    ```
 
 ## Good to know
 
 - Sales and revenue are estimates. Some items have missing values. No score guarantees sales.
+- Saturation verdicts weigh sales and shops selling similar products first. Creator count is only a supporting signal. Shop counts come from the items found, so they are minimums.
 - Product data focuses on TikTok Shop in the US.
 - Requests may use Deviantly credits. Limits depend on your plan.
 

@@ -16,12 +16,32 @@ Never guess, invent, or confess ignorance about how a Deviantly metric is comput
   - `22 creators` -> `24%`
   - `100 creators` -> `40%`
   - `1,000 creators` -> `65%`
-  - `2,400+ creators` -> `75%+` (hard Saturated threshold)
+  - `2,400+ creators` -> `75%+`
   - `10,000 creators` -> `90%`
 - **Interpretation Thresholds:**
-  - `< 35%` (**Low Competition**): Few creators promoting this item/sub-niche; strong room for new sellers and fresh creative angles.
-  - `35% – 64%` (**Medium Competition**): Active creator adoption; differentiation (hook, design angle, pricing, or bundle) matters.
-  - `≥ 65%` (**High Competition / Crowded**): Heavy creator crowding; expect tighter margins and ad/content competition. At `≥ 75%`, products are classified as `saturated`.
+  - `< 35%` (**Low creator crowding**): Few creators promote this item.
+  - `35% – 64%` (**Medium creator crowding**): Many creators promote this item.
+  - `≥ 65%` (**High creator crowding**): Very many creators promote this item.
+- This measures creators only. It does not measure sales or the number of competing shops.
+
+### Judge market saturation
+
+Never call a product or niche saturated from creator count, `saturation_pct` or `state` alone. Weigh evidence in this order:
+
+1. **Sales:** `units_7d` or `sold_7d`, `sold_30d`, revenue and `growth_pct`.
+2. **Shops selling similar products:** compare titles, product type and design in the returned items, then count distinct `store` values. Similar products from one store count as one shop.
+3. **Creators:** `creators_count` and `saturation_pct` are supporting signals only.
+
+| Sales | Shops with similar products | Reading |
+| --- | --- | --- |
+| Rising or steady | Few | Room to enter |
+| Rising or steady | Many | Proven demand, strong competition: differentiate |
+| Falling | Many | Likely saturated |
+| Falling | Few | Weak demand, not saturation |
+
+- There is no fixed cutoff for few or many. Compare within the same search and state how many items and distinct shops you checked.
+- Returned items are a sample, so the shop count is a minimum, not the market total.
+- If sales or similar-shop evidence is missing, say the saturation verdict is not certain.
 
 ## 2. Buyer Intent (`buy_intent_pct`, 0–100%)
 - **Formula:** Share of fetched TikTok video comments exhibiting Intent-to-Buy (ITB) signals (e.g. "where to buy", "link?", "just ordered", "need this"):
@@ -41,7 +61,7 @@ Never guess, invent, or confess ignorance about how a Deviantly metric is comput
 - **`emerging`**: Newly launched (`≤ 21d` POD / `≤ 30d` Dropship) with low creator count (`< 15`) and verified early traction (views, growth, or POD score). Best early-entry window.
 - **`rising`**: Positive sales/view acceleration (`growth_pct ≥ 15%–20%`) or growing early cohort with room left before crowding.
 - **`peaking`**: High current volume (`views ≥ 100K` or `units_7d ≥ 500` or `sold_count ≥ 500`) near peak demand; viable with strong creative differentiation.
-- **`saturated`**: High creator crowding (`creators_count ≥ 35` or `saturation_pct ≥ 70%–75%`) or negative velocity (`growth_pct ≤ -15%`).
+- **`saturated`**: System label for a product with `saturation_pct ≥ 65%`, or with `growth_pct ≤ -15%` and at least 25 creators. For POD, a sub-niche `saturation_pct ≥ 75%` also sets it. It is a label, not a market verdict.
 - **`evergreen`**: Mature (`≥ 120d` POD / `≥ 180d` Dropship) with steady ongoing demand and without sharp decay.
 
 ## 5. Supporting Metrics

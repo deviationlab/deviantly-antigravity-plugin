@@ -2,12 +2,12 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "deviantly",
   "displayName": "Deviantly",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Find rising TikTok Shop, dropshipping and print-on-demand products. Check niche competition, viral videos and creators with Deviantly data.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Find 5 rising TikTok Shop pet products with few creators and show the evidence for each",
-    "Check whether the LED lamp niche is too crowded to enter and give a Go, Differentiate or Avoid verdict",
+    "Find 5 rising TikTok Shop pet products and compare sales with the number of shops selling similar items",
+    "Check whether the LED lamp niche is too crowded using sales and competing shops",
     "Find Christmas t-shirt ideas for print on demand with strong buyer interest"
   ],
   "author": {
