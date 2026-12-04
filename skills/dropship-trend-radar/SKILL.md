@@ -10,7 +10,7 @@ Use this workflow for TikTok Shop dropshipping product validation and breakout p
 ## Step 1: Discover Winning Dropship Products
 Call `deviantly_get_trending_ideas` with `mode: "dropship"`.
 - Combine with `state` (`emerging`, `rising`, `peaking`, `saturated`, `evergreen`), `category`, or concise `query`.
-- Prioritize high `opportunity_score`, strong `demand_ratio` (`units_7d / creators_count`), and positive `growth_pct`. Use `saturation_pct` only as a supporting signal.
+- Prioritize high `opportunity_score`, strong `demand_ratio`, and positive `growth_pct`. Use `saturation_pct` only as a supporting signal.
 
 ## Step 2: Check Real-Time Breakout Spikes & Category Saturation
 - Call `deviantly_get_trend_spikes` (`window_hours`: 6–72) to catch sudden multi-creator product breakouts.

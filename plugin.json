@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "deviantly",
   "displayName": "Deviantly",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Find rising TikTok Shop, dropshipping and print-on-demand products. Check niche competition, viral videos and creators with Deviantly data.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [

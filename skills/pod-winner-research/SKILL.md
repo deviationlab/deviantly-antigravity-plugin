@@ -47,7 +47,7 @@ Never call a product or niche saturated from creator count, `saturation_pct` or 
 ## Step 4: Synthesize With Grounded Proof Signals
 For every recommended design/product, report ONLY verified fields:
 - **Title, Carrier & Niche/Sub-niche**
-- **Lifecycle State & Saturation**: e.g. `emerging`, `saturation_pct: 16%` (from `creators_count: 10`; creator crowding only)
-- **Demand Proof**: `revenue_30d`, `sold_30d` / `sold_7d`, `views_7d`, `buy_intent_pct` (`itb_count / comments_fetched`), and `proof_signals`
+- **Lifecycle State & Saturation**: e.g. `state`, `saturation_pct` and `creators_count` (creator crowding only)
+- **Demand Proof**: `revenue_30d`, `sold_30d` / `sold_7d`, `views_7d`, `buy_intent_pct`, and `proof_signals`
 - **Buyer Voice**: Quote actual `buyer_comments` when present
 - **Direct Links**: `product_url`, `video_url`, and `product_image_url` (never invent marketplace URLs)
